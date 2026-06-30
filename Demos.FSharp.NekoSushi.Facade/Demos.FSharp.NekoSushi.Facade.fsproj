@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="Reservation.fs" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.2" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Demos.FSharp.NekoSushi.Common.Sql\Demos.FSharp.NekoSushi.Common.Sql.fsproj" />
+      <ProjectReference Include="..\Demos.FSharp.NekoSushi.Common\Demos.FSharp.NekoSushi.Common.fsproj" />
+      <ProjectReference Include="..\Demos.FSharp.NekoSushi.DomainRepository\Demos.FSharp.NekoSushi.DomainRepository.fsproj" />
+      <ProjectReference Include="..\Demos.FSharp.NekoSushi.Domain\Demos.FSharp.NekoSushi.Domain.fsproj" />
+    </ItemGroup>
+
+</Project>

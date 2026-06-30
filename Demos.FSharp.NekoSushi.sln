@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Demos.FSharp.NekoSushi.Domain", "Demos.FSharp.NekoSushi.Domain\Demos.FSharp.NekoSushi.Domain.fsproj", "{5468BE93-2D60-490C-A6DC-1660A7482709}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Demos.FSharp.NekoSushi.Common", "Demos.FSharp.NekoSushi.Common\Demos.FSharp.NekoSushi.Common.fsproj", "{B3D99BF5-F485-49B0-8DF8-8AA6A80D2A2E}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Demos.FSharp.NekoSushi.Domain.Test", "Demos.FSharp.NekoSushi.Domain.Test\Demos.FSharp.NekoSushi.Domain.Test.fsproj", "{9F98644C-2C30-4E0A-B5D6-F0079CBECC6A}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Demos.FSharp.NekoSushi.Facade", "Demos.FSharp.NekoSushi.Facade\Demos.FSharp.NekoSushi.Facade.fsproj", "{CCB9B58F-4C8D-4C92-ADC4-7EE5C25AF52E}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Demos.FSharp.NekoSushi.DomainRepository", "Demos.FSharp.NekoSushi.DomainRepository\Demos.FSharp.NekoSushi.DomainRepository.fsproj", "{C7EC3292-3FD8-48D2-8413-6CE8285C3A89}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Demos.FSharp.NekoSushi.Common.Sql", "Demos.FSharp.NekoSushi.Common.Sql\Demos.FSharp.NekoSushi.Common.Sql.fsproj", "{4DF00DDA-FF9D-4048-9F9D-ED2092841A2A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5468BE93-2D60-490C-A6DC-1660A7482709}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5468BE93-2D60-490C-A6DC-1660A7482709}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5468BE93-2D60-490C-A6DC-1660A7482709}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5468BE93-2D60-490C-A6DC-1660A7482709}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3D99BF5-F485-49B0-8DF8-8AA6A80D2A2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3D99BF5-F485-49B0-8DF8-8AA6A80D2A2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3D99BF5-F485-49B0-8DF8-8AA6A80D2A2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3D99BF5-F485-49B0-8DF8-8AA6A80D2A2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F98644C-2C30-4E0A-B5D6-F0079CBECC6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F98644C-2C30-4E0A-B5D6-F0079CBECC6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F98644C-2C30-4E0A-B5D6-F0079CBECC6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F98644C-2C30-4E0A-B5D6-F0079CBECC6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CCB9B58F-4C8D-4C92-ADC4-7EE5C25AF52E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCB9B58F-4C8D-4C92-ADC4-7EE5C25AF52E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCB9B58F-4C8D-4C92-ADC4-7EE5C25AF52E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCB9B58F-4C8D-4C92-ADC4-7EE5C25AF52E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7EC3292-3FD8-48D2-8413-6CE8285C3A89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7EC3292-3FD8-48D2-8413-6CE8285C3A89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7EC3292-3FD8-48D2-8413-6CE8285C3A89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7EC3292-3FD8-48D2-8413-6CE8285C3A89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DF00DDA-FF9D-4048-9F9D-ED2092841A2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DF00DDA-FF9D-4048-9F9D-ED2092841A2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DF00DDA-FF9D-4048-9F9D-ED2092841A2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DF00DDA-FF9D-4048-9F9D-ED2092841A2A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
